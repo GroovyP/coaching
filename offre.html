@@ -203,6 +203,21 @@
   .case dd.resultat { color: var(--accent); font-style: italic; }
   .mention-legale { font-size: 14px; color: var(--gris); font-style: italic; margin-top: 20px; max-width: none; }
 
+  /* Témoignages */
+  .temoignages-titre { margin-top: 56px; }
+  .temoignages { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px; margin-top: 32px; }
+  .temoignage {
+    background: #fff; border: 1px solid #e5e0da; border-left: 3px solid var(--accent);
+    border-radius: 10px; padding: 30px 26px;
+  }
+  .temoignage blockquote { font-size: 19px; margin: 0 0 18px 0; }
+  .temoignage .extrait { font-size: 15px; color: var(--gris); }
+  .temoignage .auteur {
+    font-family: -apple-system, Helvetica, Arial, sans-serif;
+    font-size: 13px; letter-spacing: 1px; text-transform: uppercase;
+    color: var(--gris); margin-top: 18px; margin-bottom: 0;
+  }
+
   /* Pourquoi moi */
   .moi { display: flex; gap: 48px; align-items: flex-start; flex-wrap: wrap; }
   .moi-texte { flex: 1 1 420px; }
@@ -663,7 +678,21 @@
         </dl>
       </div>
     </div>
-    <p class="mention-legale">Situations réelles rencontrées durant mes 15 ans en entreprise, anonymisées et composites. Les témoignages nominatifs de mes premiers coachés seront publiés dès leur accord.</p>
+
+    <h3 class="temoignages-titre">Ils en parlent mieux que moi</h3>
+    <div class="temoignages">
+      <div class="temoignage">
+        <blockquote>«&nbsp;On est souvent bien plus capable qu'on ne le pense.&nbsp;»</blockquote>
+        <p class="extrait">«&nbsp;J'ai appris à prendre du recul, à moins me laisser envahir par le stress et surtout à ne plus avoir aussi peur de l'échec. J'apprends à me faire davantage confiance, à accepter que je n'ai pas besoin de tout maîtriser et que j'ai aussi le droit de me tromper.&nbsp;»</p>
+        <p class="auteur">Hélène D. — cadre en organisation</p>
+      </div>
+      <div class="temoignage">
+        <blockquote>«&nbsp;J'ai atteint mes objectifs grâce à ce coaching, et ça, ce n'est pas rien&nbsp;!&nbsp;»</blockquote>
+        <p class="extrait">«&nbsp;Étant seule à la tête de mon entreprise, j'ai vraiment apprécié d'avoir une oreille attentive à mes problématiques. Une méthode surprenante au début quand on n'en a pas l'habitude — mais dont on voit vite qu'elle est efficace.&nbsp;»</p>
+        <p class="auteur">Amélie V. — entrepreneure solo</p>
+      </div>
+    </div>
+    <p class="mention-legale">Situations réelles rencontrées durant mes 15 ans en entreprise, anonymisées et composites. Témoignages de coachés réels, publiés sous pseudonyme avec leur accord.</p>
   </div>
 </section>
 
@@ -799,7 +828,7 @@
       </details>
       <details>
         <summary>«&nbsp;Comment se passent les séances&nbsp;?&nbsp;»</summary>
-        <p>En visio, 60 minutes, une toutes les deux semaines. Entre les séances, vous m'écrivez quand une situation concrète se présente — on l'exploite ensemble.</p>
+        <p>En visio, 60 minutes, une toutes les deux semaines. Entre les séances, vous m'écrivez quand une situation concrète se présente — on l'exploite ensemble. Une coachée le résumait ainsi&nbsp;: «&nbsp;une méthode surprenante au début quand on n'en a pas l'habitude, mais dont on voit vite qu'elle est efficace&nbsp;».</p>
       </details>
       <details>
         <summary>«&nbsp;Vous êtes certifié&nbsp;?&nbsp;»</summary>
